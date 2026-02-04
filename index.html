@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Our Story</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Poppins:wght@300;400&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: #0f1020;
+      color: #fff;
+      overflow-x: hidden;
+    }
+
+    section {
+      min-height: 100vh;
+      padding: 60px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+    }
+
+    .content {
+      max-width: 800px;
+      animation: fadeUp 2s ease forwards;
+    }
+
+    h1, h2 {
+      font-family: 'Playfair Display', serif;
+      font-weight: 600;
+      margin-bottom: 20px;
+    }
+
+    p {
+      font-size: 1.05rem;
+      line-height: 1.8;
+      opacity: 0.9;
+    }
+
+    button {
+      margin-top: 30px;
+      padding: 12px 30px;
+      border: none;
+      border-radius: 30px;
+      background: #ffb7c5;
+      color: #000;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: transform 0.3s ease, background 0.3s ease;
+    }
+
+    button:hover {
+      transform: scale(1.05);
+      background: #ffc6d1;
+    }
+
+    /* Sections */
+    #opening {
+      background: radial-gradient(circle at top, #1c1d3a, #0f1020);
+    }
+
+    #dandiya {
+      background: linear-gradient(180deg, #1b1035, #301860);
+    }
+
+    #connection {
+      background: linear-gradient(180deg, #2b1c3f, #1a2a4f);
+    }
+
+    #pause {
+      background: linear-gradient(180deg, #0f1020, #1a1b2e);
+    }
+
+    #december {
+      background: linear-gradient(180deg, #ffb7a5, #ff8fa3);
+      color: #2a1020;
+    }
+
+    #her {
+      background: linear-gradient(180deg, #2a103f, #1b1b3a);
+    }
+
+    #ending {
+      background: radial-gradient(circle at bottom, #1c1d3a, #0f1020);
+    }
+
+    /* Illustrations */
+    .illustration {
+      margin: 30px auto;
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      background: rgba(255,255,255,0.1);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 3rem;
+      animation: float 4s ease-in-out infinite;
+    }
+
+    @keyframes fadeUp {
+      from {
+        opacity: 0;
+        transform: translateY(30px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes float {
+      0%, 100% {
+        transform: translateY(0);
+      }
+      50% {
+        transform: translateY(-10px);
+      }
+    }
+
+    /* Music Button */
+    .music-btn {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: rgba(255,255,255,0.15);
+      border: none;
+      border-radius: 50%;
+      width: 50px;
+      height: 50px;
+      color: #fff;
+      font-size: 1.2rem;
+      cursor: pointer;
+      backdrop-filter: blur(5px);
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Opening -->
+  <section id="opening">
+    <div class="content">
+      <h1>Some nights don’t change your plans…<br>they change your life.</h1>
+      <button onclick="scrollToSection('dandiya')">Start the Story</button>
+    </div>
+  </section>
+
+  <!-- Dandiya Night -->
+  <section id="dandiya">
+    <div class="content">
+      <div class="illustration">💃🕺</div>
+      <h2>September 28, 2025</h2>
+      <p>
+        The night was alive with music, lights, and celebration.<br>
+        Dandiya sticks moved in rhythm, laughter filled the air,<br>
+        and somewhere between all that chaos… we met.<br><br>
+        It wasn’t planned. It wasn’t dramatic.<br>
+        It was just real.
+      </p>
+    </div>
+  </section>
+
+  <!-- Connection -->
+  <section id="connection">
+    <div class="content">
+      <div class="illustration">🎶🏎️</div>
+      <h2>Conversations That Connected</h2>
+      <p>
+        We talked about Abel’s music — the kind that feels like late nights and honest emotions.<br><br>
+        We spoke about Formula 1, the thrill, the passion,<br>
+        and how cheering for Max Verstappen somehow felt the same for both of us.<br><br>
+        Some connections don’t try too hard.<br>
+        They just… click.
+      </p>
+    </div>
+  </section>
+
+  <!-- Pause -->
+  <section id="pause">
+    <div class="content">
+      <div class="illustration">⏳</div>
+      <h2>The Pause</h2>
+      <p>
+        Life happened.<br>
+        Conversations slowed.<br>
+        Silence took space where words once lived.<br><br>
+        But even then, something remained — quiet, unfinished,<br>
+        waiting patiently instead of fading away.
+      </p>
+    </div>
+  </section>
+
+  <!-- December -->
+  <section id="december">
+    <div class="content">
+      <div class="illustration">🌅</div>
+      <h2>December 6</h2>
+      <p>
+        We found our way back — not loudly, not suddenly.<br>
+        Just honestly.<br><br>
+        This time, it wasn’t just conversation.<br>
+        It was a choice.<br><br>
+        To try.<br>
+        To stay.<br>
+        To walk forward together.
+      </p>
+    </div>
+  </section>
+
+  <!-- Her -->
+  <section id="her">
+    <div class="content">
+      <div class="illustration">✨</div>
+      <h2>Her</h2>
+      <p>
+        A doctor.<br>
+        A dentist.<br>
+        Someone who carries dedication with quiet strength.<br><br>
+        Caring, focused, kind — even when the world demands more than it should.<br><br>
+        And somehow, Sumu felt familiar from the start.
+      </p>
+    </div>
+  </section>
+
+  <!-- Ending -->
+  <section id="ending">
+    <div class="content">
+      <div class="illustration">🌙</div>
+      <h2>Still Being Written</h2>
+      <p>
+        This story isn’t loud.<br>
+        It isn’t rushed.<br><br>
+        It’s gentle.<br>
+        It’s real.<br><br>
+        This story is still being written…<br>
+        and I’m grateful it’s with you.
+      </p>
+    </div>
+  </section>
+
+  <!-- Music -->
+  <audio id="bgMusic" loop>
+    <source src="https://cdn.pixabay.com/audio/2022/03/15/audio_2b32c6d97a.mp3" type="audio/mp3">
+  </audio>
+
+  <button class="music-btn" onclick="toggleMusic()">🎵</button>
+
+  <script>
+    function scrollToSection(id) {
+      document.getElementById(id).scrollIntoView({ behavior: 'smooth' });
+    }
+
+    const music = document.getElementById("bgMusic");
+    let playing = false;
+
+    function toggleMusic() {
+      if (!playing) {
+        music.play();
+        playing = true;
+      } else {
+        music.pause();
+        playing = false;
+      }
+    }
+  </script>
+
+</body>
+</html>
